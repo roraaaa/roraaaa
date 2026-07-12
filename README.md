@@ -11,6 +11,8 @@ My main tech stack is Java, Phython, Flutter and Javascript. Some of the tools I
 
 Currently im building an app based on (Antigravity + Flutter + Stitch)
 
+Some of my projects are private so it won't show much on my calendar
+
 <!--
 **roraaaa/roraaaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
