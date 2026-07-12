@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 
-I'm Clarence,a software engineer based in Philippines.
+I'm Clarence, a software engineer based in Philippines.
 
 I'm mainly interested in web and app development
 
